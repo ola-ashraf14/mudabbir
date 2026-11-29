@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: "IBM";
+    src: url(../fonts/IBM_Plex_Sans_Arabic/IBMPlexSansArabic-Medium.ttf)
+}
+:root{
+    
+        --color-red-100: oklch(93.6% .032 17.717);
+    --color-red-500: #fb2c36;
+    --color-red-600: #e7000b;
+    --color-red-800: #9f0712;
+    --color-orange-100: oklch(95.4% .038 75.164);
+    --color-orange-500: #ff6900;
+    --color-orange-600: #f54900;
+    --color-orange-800: #9f2d00;
+    --color-yellow-100: oklch(97.3% .071 103.193);
+    --color-yellow-600: #d08700;
+    --color-yellow-800: #894b00;
+    --color-green-50: #f0fdf4;
+    --color-green-100: #dcfce7;
+    --color-green-400: #06df72;
+    --color-green-500: #00c950;
+    --color-green-600: #00a63e;
+    --color-green-700: #008235;
+    --color-green-800: #026630;
+    --color-emerald-100: #d0fae5;
+    --color-emerald-600: #009966;
+    --color-emerald-800: #006045;
+    --color-cyan-100: #cefafe;
+    --color-cyan-600: #0092b8;
+    --color-cyan-800: #005f78;
+    --color-blue-50: oklch(97% .014 254.604);
+    --color-blue-100: oklch(93.2% .032 255.585);
+    --color-blue-500: #2b7fff;
+    --color-blue-600: #155dfb;
+    --color-blue-700: #1447e6;
+    --color-blue-800: #193cb8;
+    --color-blue-900: #1c398e;
+    --color-indigo-50: #eef2ff;
+    --color-indigo-100: oklch(93% .034 272.788);
+    --color-indigo-500: #615fff;
+    --color-indigo-600: #4f39f6;
+    --color-indigo-700: #432dd7;
+    --color-indigo-800: #372aac;
+    --color-purple-100: oklch(94.6% .033 307.174);
+    --color-purple-500: oklch(62.7% .265 303.9);
+    --color-purple-600: oklch(55.8% .288 302.321);
+    --color-purple-800: oklch(43.8% .218 303.724);
+    --color-pink-100: oklch(94.8% .028 342.258);
+    --color-pink-500: oklch(65.6% .241 354.308);
+    --color-pink-600: oklch(59.2% .249 .584);
+    --color-rose-700: #c70036;
+    --color-gray-50: #f9fafb;
+    --color-gray-100: #f3f4f6;
+    --color-gray-200: oklch(92.8% .006 264.531);
+    --color-gray-700:#4a5565;
+    --color-black:#101828;
+    
+    
+    /* -- */
+
+}
+body{
+    font-family:"IBM", sans-serif;
+    color: #101828;
+    font-size: 12px;
+    /* margin-block:20PX; */
+    line-height: 1.6;
+    
+}
+img{
+    width: 100%;
+    display: block;
+}
+a{
+    text-decoration: none;
+    cursor: pointer;
+      color: var(--color-gray-700);
+
+}
+main{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-block: 30px;
+}
+h2{
+    color: var(--color-black);
+    font-weight: 400;
+    font-size: 20px;
+}
+ul{
+    list-style: none;
+}

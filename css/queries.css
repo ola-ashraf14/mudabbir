@@ -1,0 +1,153 @@
+@media (min-width: 650px) {
+    .header-content {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .profile-user {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .name-user {
+        display: block;
+    }
+
+    .status-user {
+        display: flex;
+        align-items: center;
+    }
+
+    .ms-status-user {
+        display: none;
+    }
+
+    /* .user-info {
+        display: block;
+    } */
+}
+
+@media (min-width: 768px) {
+    .status-account {
+        display: block;
+    }
+
+    .dashboard {
+        display: grid;
+        gap: 15px;
+        grid-template-columns: 10% minmax(0, 1fr);
+    }
+    .sidebar{
+        display: block;
+        
+    }
+    
+     .stat {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+    }
+    .brand-title{
+    font-size: 30px;
+    }
+    .brand-subtitle{
+    font-size: 14px;
+    }
+    .text-nav{
+        display: none;
+    }
+    
+    main {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 1rem;
+        grid-template-areas:
+            "header header header header header header"
+            "stat stat stat stat stat stat"
+            
+            "activities activities activities analysis analysis analysis"
+            "transaction transaction transaction transaction transaction transaction"
+            " bills bills bills summaryAcount summaryAcount summaryAcount"
+            "budget budget budget payment payment payment"
+            "budget budget budget . . ."
+            
+    }
+
+    .header-content {
+        grid-area: header;
+    }
+
+    .stat {
+        grid-area: stat;
+    }
+
+    .recent-transactions {
+        grid-area: transaction;
+    }
+    .activities {
+     grid-area: activities;
+    }
+    .bills {
+        grid-area: bills;
+    }
+
+    .budget {
+        grid-area: budget;
+    }
+
+    .analysis {
+        grid-area: analysis;
+    }
+
+    .account-summary {
+        grid-area: summaryAcount;
+    }
+
+    .payment-method {
+        grid-area: payment;
+    }
+    .activity-item{
+        padding: 8px;
+        font-weight: normal;
+    }
+    
+
+   
+}
+
+@media (min-width: 992px) {
+    .dashboard {
+        grid-template-columns: 20% minmax(0, 1fr) ;
+    }
+    main {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+        grid-template-areas:
+            "header header header"
+            "stat stat stat"
+            "activities transaction transaction"
+            "bills transaction transaction"
+            "budget analysis payment"
+            "budget summaryAcount payment";
+            
+    }
+    main.content > * {
+    min-width: 0;
+  }
+    .text-nav{
+        display: block;
+    }
+
+    
+   
+}
+
+@media (min-width: 1200px) {
+}
+
+@media (min-width: 1400px) {
+}
